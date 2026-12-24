@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the version of SIGMAnGO you used. Include its authors,
+  release year, software name, version and GitHub release URL.
+type: software
+license: BSD-3-Clause
+title: SIGMAnGO
+version: "0.1.0"
+date-released: "2026-12-24"
+repository-code: https://github.com/Rongjun-ANU/SIGMAnGO
+url: https://github.com/Rongjun-ANU/SIGMAnGO/releases/tag/v0.1.0
+authors:
+  - family-names: Huang
+    given-names: Rongjun
+abstract: >-
+  SIGMAnGO derives spatially resolved stellar and ionised gas properties
+  from nGIST outputs. It was developed for the MAUVE survey using VLT/MUSE
+  observations of nearby galaxies.
